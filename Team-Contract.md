@@ -22,7 +22,7 @@
 | Maggie Mao         | x                    | y9mao@ucsd.edu     |
 | Alejandro Marquez  | x                    | a1marque@ucsd.edu  |
 | Baitong Hu         | x                    | b1hu@ucsd.edu      |
-| Riad Kassem        | x                    | rkassemh@ucsd.edu  |
+| Riad Kassem        | Rudy                 | rkassemh@ucsd.edu  |
 | Nicole Trappe      | Nicole               | ntrappe@ucsd.edu   |
 
 🚨 Initial here if the team member information about you is correct: ______
