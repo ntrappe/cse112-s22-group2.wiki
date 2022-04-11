@@ -1,4 +1,3 @@
-# Meeting Note - April 10
 ##### Team: Brute Force II | Group 2
 
 ### Overview
