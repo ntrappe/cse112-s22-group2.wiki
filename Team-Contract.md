@@ -17,7 +17,7 @@
 | ------------------ | -------------------- | ------------------ |
 | Angelica Consengco | x                    | jconseng@ucsd.edu  |
 | George Gavrilov    | x                    | ggavrilov@ucsd.edu |
-| Mingyu Li          | x                    | mil074@ucsd.edu    |
+| Mingyu Li          | Derrick              | mil074@ucsd.edu    |
 | Motoki Shintani    | x                    | mshintani@ucsd.edu |
 | Maggie Mao         | x                    | y9mao@ucsd.edu     |
 | Alejandro Marquez  | x                    | a1marque@ucsd.edu  |
