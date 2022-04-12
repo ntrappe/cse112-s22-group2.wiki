@@ -20,7 +20,7 @@
 | Mingyu Li          | Derrick              | mil074@ucsd.edu    |
 | Motoki Shintani    | x                    | mshintani@ucsd.edu |
 | Maggie Mao         | x                    | y9mao@ucsd.edu     |
-| Alejandro Marquez  | x                    | a1marque@ucsd.edu  |
+| Alejandro Marquez  | Alex                 | a1marque@ucsd.edu  |
 | Baitong Hu         | x                    | b1hu@ucsd.edu      |
 | Riad Kassem        | Rudy                 | rkassemh@ucsd.edu  |
 | Nicole Trappe      | Nicole               | ntrappe@ucsd.edu   |
