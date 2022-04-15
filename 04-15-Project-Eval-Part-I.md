@@ -12,6 +12,8 @@
 - each person **WILL NOT** explain, vouch, or introduce their project because we want fresh eyes
   - if people have clarifying questions or want to review aspects later, then they can ask the person who owns the repo
 - schedule Sunday + Monday meetings
+- once we have the metrics, we need to figure out how each will be weighed into a ranking
+- assign 1 project per person + potentially write up an eval guide that they can complete + add their score to
 
 ### Attendance
 - [ ] Rudy Kassem
