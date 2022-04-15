@@ -4,6 +4,7 @@ Welcome to the cse112-s22-group2 wiki!
   - [Team Page](https://github.com/ntrappe/cse112-s22-group2/wiki/Brute-Force-II---Team-Page)
   - Meetings
     - [04-10-Kickoff](https://github.com/ntrappe/cse112-s22-group2/wiki/04-10-kickoff)
+    - [04-15-Project-Eval-Part-I](https://github.com/ntrappe/cse112-s22-group2/wiki/04-15-Project-Eval-Part-I)
   - Prep
     - [CSE 110 Project Evaluation Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Project-Evaluation-Guide)
 - Specs
