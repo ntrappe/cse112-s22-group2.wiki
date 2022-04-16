@@ -1,6 +1,10 @@
 Welcome to the cse112-s22-group2 wiki!
 
 - Admin
+  - <details>
+      <summary>The Team</summary>
+      - <a href="https://github.com/ntrappe/cse112-s22-group2/wiki/Meeting-Note-Guide>Sample Meeting Note</a>
+    </details>
   - [Team Page](https://github.com/ntrappe/cse112-s22-group2/wiki/Brute-Force-II---Team-Page)
   - <details>
       <summary>Meetings</summary>
