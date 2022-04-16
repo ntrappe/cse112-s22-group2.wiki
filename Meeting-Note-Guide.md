@@ -1,9 +1,9 @@
-##### Team: Brute Force II | Group 2
+#### Team: Brute Force II | Group 2
 
 ### Overview
-| Date       | Time      | Type of Meeting          | Where   |
-| ---------- | --------- | ------------------------ | ------- |
-| `mm-dd-yy` | `time`    | `e.g. planning, kickoff` | Zoom    |
+| Date       | Time      | Type of Meeting          | Where   | Note Taker |
+| ---------- | --------- | ------------------------ | ------- | ---------- |
+| `mm-dd-yy` | `time`    | `e.g. planning, kickoff` | Zoom    | `name`     |
 
 ### Prep
 - this is optional but may be helpful to set the agenda for the meeting
