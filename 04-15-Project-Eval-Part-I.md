@@ -1,4 +1,4 @@
-##### Team: Brute Force II | Group 2
+#### Team: Brute Force II | Group 2
 
 ### Overview
 | Date       | Time      | Type of Meeting   | Where   | Note Taker   |
