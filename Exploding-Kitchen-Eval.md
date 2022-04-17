@@ -3,7 +3,7 @@
 # Overview
 | Date     | Evaluator     | Github Project Link      |  Final Score | 
 | -------- | ------------- | ------------------------ | ------------ | 
-| 04-17-22 | Nicole Trappe | `https://github.com/...` | `/10`        |
+| 04-17-22 | Nicole Trappe | [Exploding Kitchen](https://github.com/cse110-fa21-group33/cse110-fa21-group33) | `/10` |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
@@ -45,7 +45,7 @@ If you would like to use a **video**:
 ### Error Handling
 - limited error handling
   - tested invalid inputs like `-1`, `abc`, `100000000000` on all the inputs to the recipe card
-  - when given invalid inputs to *Scoville Heat Units**, user isn't warned but it looks like it defaults to a more normal range when submitting (thought you can only see this once you try to `edit` again)
+  - when given invalid inputs to **Scoville Heat Units**, user isn't warned but it looks like it defaults to a more normal range when submitting (thought you can only see this once you try to `edit` again)
 - if a user doesn't input the right search, could be helpful to give some close/popular suggestions so it's not just empty
 
 ### User Control
@@ -71,13 +71,14 @@ If you would like to use a **video**:
 ## Tech Use - 10%
 > Which tools, languages, or technologies did they use? How many? How much effort would it take for you to feel comfortable using those tools or writing in those languages?
 
-`<Your notes here>`
+- I'm a sucker for HTML, CSS, & JavaScript. I've had experience using all for 3 quarters now and I think they're more legible and easier to learn as a beginner. They'll also mirror some of the 110 labs so we'll have references if we need them. It won't take too much effort. 
+- For the pipeline, they used GitHub Actions to run the linter (eslint), Jest testing, JSDocs generation, and Codacy security scans. I'm familiar with Actions, eslint, and Jest. However, I've never used Codacy so that'll require some learning.
 
-#### Score: /10
+#### Score: 10/10
 
 ## Motivation - 10%
 > How much do you want to work or do not want to work on this project?
 
-`<Your notes here>`
+- There's so much potential here! A lot of the hard stuff: creating a recipe card, storing it, deleting it, etc. is already done. The vast majority of improvements can be on the UI, accessibility, and perfecting some features (like search). 
 
-#### Score: /10
+#### Score: 9/10
