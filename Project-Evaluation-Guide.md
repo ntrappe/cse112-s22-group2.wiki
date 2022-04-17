@@ -1,79 +1,54 @@
-# Project Evaluation Guide
+#### Team: Brute Force II | Group 2
 
-**Name:** 
+# Overview
+| Date       | Evaluator   | Github Project Link      |  Final Score | 
+| ---------- | ----------- | ------------------------ | ------------ | 
+| `mm-dd-yy` | `your name` | `https://github.com/...` | `/10`       |
 
-**Project:**
+# Evaluation
+Create a copy of this guide for yourself and add it to the Wiki.
 
-**Project Link:**
+If you have issues in accessing the repo, contact the owner which you can find [here](https://github.com/ntrappe/cse112-s22-group2/wiki/04-15-Project-Eval-Part-I).
 
-***
+If you would like to add **images** to your write-up:
+- drop the image in `admin/media/images/<your-name>` in the repo
+-display it using `![<image name>](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/<your-name>/<file name>)`
 
-## Overview
-- Out of 10, how close was this product in completing its end goal? ____
-- Out of 10, how solid was the architecture? ____
-- Out of 10, how solid was the testing? ____
-- Out of 10, how solid was the UI? ____
-- Out of 10, how solid was the performance? ____
-- Out of 10, how solid was the accessibility? ____
+If you would like to use a **video**:
+- drop the video in `admin/media/videos/<your-name>` in the repo
+- display it using `![<image name>](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/videos/<your-name>/<file name>)`
 
-## End Goal Completion
-- [ ] What was their target audience?
-  - [ ] Was this audience too broad or too narrow
-  - [ ] Does the product fit the target audience?
-- [ ] What were the user needs/goals?
-  - [ ] Does the product meet the needs/goals?
+## Functionality - 35%
+> Does it load on the page? Do all the features work? Does it do what something of that category should do? Also check how well it works on other devices, networks, browsers, and on mobile.
 
-## Usability
-- [ ] Does the UI respond well with small + large screen size?
-- [ ] Does the UI respond well to a rotation?
-- [ ] Is it usable by a screen-reader?
-- [ ] Is it usable for those with the most general form of colorblindness?
-- [ ] Does the UI respond well to enlarging the font size?
-- [ ] Do elements have tags/labels for accessibility?
-- [ ] Do things jump/move weirdly?
-- [ ] Are there any typos, missing icons or fonts?
-- [ ] Any other usability issues?
+`<Your notes here>`
 
-## Performance
-- [ ] Test on Lighthouse
-- [ ] How long does it take to load on modern vs older systems?
+#### Score: /10
 
-## Code Cleanliness
-- [ ] Are the code files structured in a file system?
-- [ ] Do most code files lack function headers, comments, or useful naming conventions?
-- [ ] Code duplication?
-- [ ] Any that shouldn't be there (i.e. removed by a `.gitignore`) like `node_modules`or `.swp`files?
+## Readability - 25%
+> Is it easy to intuit what the code does? Are there comments, function headers, good variable names? Are the files very long? Does the file system follow some logical order? How easy is it to understand what each file does? How easy is it to understand what calls what, inputs or outputs, and the connections between files?
 
-## Architecture
-- [ ] What type of architecture did they use (e.g. Components)?
-- [ ] How do elements communicate/receive information?
-- [ ] What is the scoping? Example: does every element know about each other?
+`<Your notes here>`
 
-## CI/CD Pipeline
-- [ ] Do they have linting? And for what (e.g. HTML, CSS, etc.)
-- [ ] Does it publish JSDocs/some form of docs?
-- [ ] Does it deploy to a site?
-- [ ] How easy/efficient is it to use?
+#### Score: /10
 
-## Documentation
-- [ ] Did they document their architecture?
-- [ ] Did they document design decisions (ADRs)?
-- [ ] Did they document testing?
-- [ ] Did they document how the file system is structured or any files?
+## User Experience - 20%
+> Is it clear how to interact with the app? Where there signals for what to do, what happened, if something went wrong, etc. Did it feel natural/intuitive/easy? Designers typically evaluate this with a study of [affordances, signifiers, feedback, etc.](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/docs/DesignSlidesCSE110.pdf)
 
-## Testing
-- [ ] Was the test coverage sufficient?
-- [ ] Do they have unit tests?
-  - [ ] How close to core functionality vs verbose?
-- [ ] Do they have performance tests?
-- [ ] Do they have UI tests?
-- [ ] How clean or well designed were the test cases?
+`<Your notes here>`
 
-## Agile Process
-- [ ] Did they break down the work into issues?
-- [ ] Did they show evidence of test-driven-development?
-- [ ] Is there a project board?
-- [ ] Design patterns?
-- [ ] Number of branches?
-- [ ] How clean were the branches?
-- [ ] Is there a code review system? How well done?
+#### Score: /10
+
+## Tech Use - 10%
+> Which tools, languages, or technologies did they use? How many? How much effort would it take for you to feel comfortable using those tools or writing in those languages?
+
+`<Your notes here>`
+
+#### Score: /10
+
+## Motivation - 10%
+> How much do you want to work or do not want to work on this project?
+
+`<Your notes here>`
+
+#### Score: /10
