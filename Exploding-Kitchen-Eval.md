@@ -29,6 +29,15 @@ If you would like to use a **video**:
 ### Main Page
 - really enjoy that every time you type in something, you can see the results changing to match
 
+### Browsers
+- minor differences across Firefox/Safari (all fixable with a few css commands)
+
+### Audience
+- because of the graphics, colors, and focus on "challenges" and level of spicy, seems geared towards a young, male (likely college) audience
+  - from this audience, they are likely to put little effort into writing elaborate descriptions or too many steps
+  - more likely they want **time**, **images**, a **list of ingredients**, and brief **directions**
+  - unlikely to go back to a recipe after making it and click `I Made This!`
+- I'd prefer we target a different audience and move away from the challenges taking up so much focus
 
 #### Score: /10
 
@@ -60,11 +69,28 @@ If you would like to use a **video**:
 - buttons clearly clickable from cursor change (no other visible change)
 - slider not clearly clickable (no change)
 - text box entries have cursor change but no other indication it's modifiable
+- the recipe cards do seem selectable (visible change) which is great
 
 #### Signifiers
 - in recipe card, Prep and Cook Time each have 2 entry boxes but they don't have any labels
   - user might not be sure if this is supposed to be the min/max cook times
+- slider bar not obvious that it's a filter for spice level
+- like the obvious signifier of the chilly pepper for spice level
+- I'd expect that clicking the check box on a direction or ingredient would cross out (strike through) that text
+  - unlikely that a user would spend the time to check this off (for the audience)
 
+#### Feedback
+- overall, very little feedback that an action occurred
+- nothing for error handling, suggestions, or visual changes that you pressed, hovered, etc.
+
+#### Accessibility
+- images need text labels
+- ordering should be modified in some places
+  - for example, on recipe card, `edit` or action buttons should be higher in hierarchy so the screenreader can find it before reading through a long description
+- buttons like on directions should have labels to know the state and how to interact
+- keyboard shortcuts should be added
+- passes Deutanopia + Protanopia (red/green) [tests](https://www.toptal.com/designers/colorfilter)
+- large font resizing well supported
 
 #### Score: /10
 
