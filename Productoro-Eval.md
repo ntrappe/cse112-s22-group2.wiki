@@ -42,7 +42,7 @@ If you would like to use a **video**:
 > Is it clear how to interact with the app? Where there signals for what to do, what happened, if something went wrong, etc. Did it feel natural/intuitive/easy? Designers typically evaluate this with a study of [affordances, signifiers, feedback, etc.](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/docs/DesignSlidesCSE110.pdf)
 
 * `Signifiers: + clear start button, + thorough instructions, + clear settings button, + large font size`  
-* `Affordances: + start button greyed out when timer is on which indicates it is running and when you press reset the buttons toggle, + most buttons become greyed out to show user clicked it, - unclear what dots above timer are supposed to do and what the colors mean (could be linked to it not functioning properly) (see below)'
+* `Affordances: + start button greyed out when timer is on which indicates it is running and when you press reset the buttons toggle, + most buttons become greyed out to show user clicked it, - unclear what dots above timer are supposed to do and what the colors mean (could be linked to it not functioning properly) (see below)`
 ![example header](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/angelica/dots.png) 
 * `Feedback: + useful counter that indicates how many pomodoros are completed, - unclear how "streak" feature works (is it tied to user session cookie?)`  
 * `Natural Patterns: + simple UI/UX that centers around the timer which is the main focus, so I'd say this shows meaningful design choices, + natural way to toggle settings (see image below)`
