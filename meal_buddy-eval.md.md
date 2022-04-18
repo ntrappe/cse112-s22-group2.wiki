@@ -38,7 +38,7 @@ If you would like to use a **video**:
 > Is it easy to intuit what the code does? Are there comments, function headers, good variable names? Are the files very long? Does the file system follow some logical order? How easy is it to understand what each file does? How easy is it to understand what calls what, inputs or outputs, and the connections between files?
 
 A vast majority of this project is very well organized in terms of readability
- - The code is very clean in terms of format variable/function names
+ - The code is very clean in terms of format and variable/function names
  - Have general comments in the code that help with tracking
  - The repo itself is very organized with all of the files being in all of the right places
  - Have good README that explains the structure of the repo
