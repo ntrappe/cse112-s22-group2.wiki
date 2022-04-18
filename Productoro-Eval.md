@@ -41,7 +41,12 @@ If you would like to use a **video**:
 ## User Experience - 20%
 > Is it clear how to interact with the app? Where there signals for what to do, what happened, if something went wrong, etc. Did it feel natural/intuitive/easy? Designers typically evaluate this with a study of [affordances, signifiers, feedback, etc.](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/docs/DesignSlidesCSE110.pdf)
 
-`<Your notes here>`
+* `Signifiers: 
+  clear start button, instruction manual`  
+* `Affordances: <Your notes here>`  
+* `Feedback: <Your notes here>`  
+* `Natural Patterns: <Your notes here>`
+* `Overall thoughts: `
 
 #### Score: /10
 
