@@ -3,7 +3,7 @@
 # Overview
 | Date       | Evaluator   | Github Project Link      |  Final Score | 
 | ---------- | ----------- | ------------------------ | ------------ | 
-| 4/17/2022 | Georeg Gavrilov | [Meal Buddy](https://github.com/cse110-fa21-group28/meal-buddy) | `6.8/10`       |
+| 4/17/2022 | George Gavrilov | [Meal Buddy](https://github.com/cse110-fa21-group28/meal-buddy) | `6.8/10`       |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
@@ -22,9 +22,9 @@ If you would like to use a **video**:
 > Does it load on the page? Do all the features work? Does it do what something of that category should do? Also check how well it works on other devices, networks, browsers, and on mobile.
 
 ### Basics
-- All pages load in just fine (fully fucntional)
-- Can sign in with google account (actaully tracks your created recipes on your personal account)
-- Can create/delete recipes, works as inteded
+- All pages load in just fine (fully functional)
+- Can sign in with google account (actually tracks your created recipes on your personal account)
+- Can create/delete recipes, works as intended
 - The 'planning' part of the planner doesn't work (at least the button for it doesn't). So that feature is out of the way
 - Works on different browsers, but does not work on mobile (the scaling is completely off)
 - Can not use the website without an account
@@ -37,8 +37,8 @@ If you would like to use a **video**:
 ## Readability - 25%
 > Is it easy to intuit what the code does? Are there comments, function headers, good variable names? Are the files very long? Does the file system follow some logical order? How easy is it to understand what each file does? How easy is it to understand what calls what, inputs or outputs, and the connections between files?
 
-A vast majority of this project is very well organzied in terms of readability
- - The code is very clean in terms of format varoable/function names
+A vast majority of this project is very well organized in terms of readability
+ - The code is very clean in terms of format variable/function names
  - Have general comments in the code that help with tracking
  - The repo itself is very organized with all of the files being in all of the right places
  - Have good README that explains the structure of the repo
@@ -52,7 +52,7 @@ A vast majority of this project is very well organzied in terms of readability
 The site itself is very basic, or too basic if being honest.
 - The UI, even though is clean, but relatively plain
 - Although there are CRUD features, that all it really has (for creating/deleting/editing the recipes)
-- One of the fucntionalities (meal planner) doesn't work (which is somewhat a big part of this website from the name of it)
+- One of the functionalities (meal planner) doesn't work (which is somewhat a big part of this website from the name of it)
 - Once again, can't use it unless you log-in, which is a bummer
 
 #### Score: 5/10
