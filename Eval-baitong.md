@@ -26,9 +26,9 @@ I really know poor about html and css, I'm not sure whether I can properly evalu
 *The naming of all the code makes sense and makes me understand easily
 *Every part of code has proper header claims the function of the code follows.
 *Variable names obviously indicate the object it represent. 
-*Code contain in main.js(about 400 lines) and storage.js(about 250 lines), I think it's too long for a file.
+*Code contain in main.js(about 400 lines) maybe too long?.
 *Most files follow in some order(audio, gif and image in media folder, code in source folder). components in main.js are well organized in components folder, which I can easily understand the whole file system.
-#### Score: 8/10
+#### Score: 9/10
 
 ## User Experience - 20%
 > Is it clear how to interact with the app? Where there signals for what to do, what happened, if something went wrong, etc. Did it feel natural/intuitive/easy? Designers typically evaluate this with a study of [affordances, signifiers, feedback, etc.](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/docs/DesignSlidesCSE110.pdf)
