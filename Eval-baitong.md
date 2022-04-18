@@ -7,7 +7,7 @@
 
 # Evaluation
 
-This project is for people to better use The Pomodoro Technique.
+This project is for helping people to better use The Pomodoro Technique.
 
 ## Functionality - 35%
 > Does it load on the page? Do all the features work? Does it do what something of that category should do? Also check how well it works on other devices, networks, browsers, and on mobile.
