@@ -3,7 +3,7 @@
 # Overview
 | Date       | Evaluator   | Github Project Link      |  Final Score | 
 | ---------- | ----------- | ------------------------ | ------------ | 
-| `04-17-22` | `Angelica Consengco` |`https://github.com/nidhigiridhar/cse110-w21-group35` | `/10`       |
+| `04-17-22` | `Angelica Consengco` |`https://github.com/nidhigiridhar/cse110-w21-group35` | `6.2/10`       |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
@@ -21,9 +21,9 @@ If you would like to use a **video**:
 ## Functionality - 35%
 > Does it load on the page? Do all the features work? Does it do what something of that category should do? Also check how well it works on other devices, networks, browsers, and on mobile.
 
-`<Your notes here>`
 
-#### Score: /10
+`Most features worked as intended as per the app description, including all graphics being rendered. However, what didn't work includes: audio notifications, slight bug in keyboard shortcuts (need to toggle to reset in order to start timer), and dots above timer either did not work or they did, but no description of what their purpose is was given. `
+#### Score: 7.5/10
 
 ## Readability - 25%
 > Is it easy to intuit what the code does? Are there comments, function headers, good variable names? Are the files very long? Does the file system follow some logical order? How easy is it to understand what each file does? How easy is it to understand what calls what, inputs or outputs, and the connections between files?
@@ -41,14 +41,14 @@ If you would like to use a **video**:
 ## User Experience - 20%
 > Is it clear how to interact with the app? Where there signals for what to do, what happened, if something went wrong, etc. Did it feel natural/intuitive/easy? Designers typically evaluate this with a study of [affordances, signifiers, feedback, etc.](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/docs/DesignSlidesCSE110.pdf)
 
-* `Signifiers: 
-  clear start button, instruction manual`  
-* `Affordances: <Your notes here>`  
-* `Feedback: <Your notes here>`  
-* `Natural Patterns: <Your notes here>`
-* `Overall thoughts: `
+* `Signifiers: + clear start button, + thorough instructions, + clear settings button, + large font size`  
+* `Affordances: + start button greyed out when timer is on which indicates it is running and when you press reset the buttons toggle, + most buttons become greyed out to show user clicked it, - unclear what dots above timer are supposed to do and what the colors mean (could be linked to it not functioning properly) (see below)'
+![example header](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/angelica/dots.png) 
+* `Feedback: + useful counter that indicates how many pomodoros are completed, - unclear how "streak" feature works (is it tied to user session cookie?)`  
+* `Natural Patterns: + simple UI/UX that centers around the timer which is the main focus, so I'd say this shows meaningful design choices, + natural way to toggle settings (see image below)`
+![example header](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/angelica/settings.png) 
 
-#### Score: /10
+#### Score: 8/10
 
 ## Tech Use - 10%
 > Which tools, languages, or technologies did they use? How many? How much effort would it take for you to feel comfortable using those tools or writing in those languages?
