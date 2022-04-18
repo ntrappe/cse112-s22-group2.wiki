@@ -91,7 +91,7 @@
 | Baitong    | 4-9   | [@cse110-w21-group33](https://github.com/ntrappe/cse110-w21-group33)               | Nicole    |
 | George     | 5-6   | [@meal-buddy](https://github.com/cse110-fa21-group28/meal-buddy) | Mingyu    |
 | Mingyu     | 6-7   | [@birds-of-a-feather-cse-110-team-5](https://github.com/CSE-110-Winter-2022/birds-of-a-feather-cse-110-team-5) | Motoki    |
-| Motoki     | 7-1   | x                                                                                  | Rudy      |
+| Motoki     | 7-1   | [@TritonEats](https://github.com/StevenHTWu/TritonEats) | Rudy      |
 | Maggie     | 8-2   | [@cse110-w21-group35](https://github.com/nidhigiridhar/cse110-w21-group35)         | Alejandro |
 | Nicole     | 9-5   | [@cse110-fa21-group33](https://github.com/cse110-fa21-group33/cse110-fa21-group33) | George    |
 
