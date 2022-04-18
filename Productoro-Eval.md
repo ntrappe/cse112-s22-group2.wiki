@@ -3,7 +3,7 @@
 # Overview
 | Date       | Evaluator   | Github Project Link      |  Final Score | 
 | ---------- | ----------- | ------------------------ | ------------ | 
-| `04-17-22` | `Angelica Consengco` |`https://github.com/nidhigiridhar/cse110-w21-group35` | `6.2/10`       |
+| `04-17-22` | `Angelica Consengco` |`https://github.com/nidhigiridhar/cse110-w21-group35` | `7.275/10`       |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
@@ -22,8 +22,8 @@ If you would like to use a **video**:
 > Does it load on the page? Do all the features work? Does it do what something of that category should do? Also check how well it works on other devices, networks, browsers, and on mobile.
 
 
-`Most features worked as intended as per the app description, including all graphics being rendered. However, what didn't work includes: audio notifications, slight bug in keyboard shortcuts (need to toggle to reset in order to start timer), and dots above timer either did not work or they did, but no description of what their purpose is was given. `
-#### Score: 7.5/10
+`Most features worked as intended as per the app description, including all graphics being rendered. However, what didn't work includes: slight bug in keyboard shortcuts (need to toggle to reset in order to start timer), and dots above timer either did not work or they did, but no description of what their purpose is was given. `
+#### Score: 8.5/10
 
 ## Readability - 25%
 > Is it easy to intuit what the code does? Are there comments, function headers, good variable names? Are the files very long? Does the file system follow some logical order? How easy is it to understand what each file does? How easy is it to understand what calls what, inputs or outputs, and the connections between files?
@@ -64,4 +64,4 @@ If you would like to use a **video**:
 
 `I think that this project has a great foundation in both the working app and also the code base. I think that with a strong foundation, we could focus a lot more on optimization and adding features so it is appealing to take this project on. However, the nature of the app is quite simple, as it a timer so I feel like that might limit creativity because there is only so much we can add feature-wise without overdoing it. I would be interested to transform this project visually due to its simple nature in function. So, overall I would be satisfied and comfortable working on this project from its current state.`  
 
-#### Score: 7.5/10
+#### Score: 8/10
