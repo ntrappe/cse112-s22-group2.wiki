@@ -13,6 +13,7 @@
 - [Alejandro's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Tag.it-Eval)
 - [Nicole's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Exploding-Kitchen-Eval)
 - [Mingyu's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/birds-of-a-feather-cse-110-team-5-Eval)
+- [Angelica's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Productoro-Eval)
 
 ### Specs
 - TBD
