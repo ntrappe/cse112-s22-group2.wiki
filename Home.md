@@ -11,6 +11,7 @@
 #### Prep
 - [CSE 110 Evaluation Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Project-Evaluation-Guide)
 - [Alejandro's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Tag.it-Eval)
+- [Nicole's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Exploding-Kitchen-Eval)
 
 ### Specs
 - TBD
