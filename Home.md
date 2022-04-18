@@ -2,29 +2,30 @@
 
 #### The Team</summary>
 
--   [Team Page](https://github.com/ntrappe/cse112-s22-group2/wiki/Brute-Force-II---Team-Page)
+- [Team Page](https://github.com/ntrappe/cse112-s22-group2/wiki/Brute-Force-II---Team-Page)
 
 #### Meetings
 
--   [Sample Meeting Note](https://github.com/ntrappe/cse112-s22-group2/wiki/Meeting-Note-Guide)
--   [04-10-Kickoff](https://github.com/ntrappe/cse112-s22-group2/wiki/04-10-kickoff)
--   [04-15-Project-Eval-Part-I](https://github.com/ntrappe/cse112-s22-group2/wiki/04-15-Project-Eval-Part-I)
+- [Sample Meeting Note](https://github.com/ntrappe/cse112-s22-group2/wiki/Meeting-Note-Guide)
+- [04-10-Kickoff](https://github.com/ntrappe/cse112-s22-group2/wiki/04-10-kickoff)
+- [04-15-Project-Eval-Part-I](https://github.com/ntrappe/cse112-s22-group2/wiki/04-15-Project-Eval-Part-I)
 
 #### Prep
 
--   [CSE 110 Evaluation Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Project-Evaluation-Guide)
--   [Alejandro's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Tag.it-Eval)
--   [Nicole's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Exploding-Kitchen-Eval)
--   [Mingyu's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/birds-of-a-feather-cse-110-team-5-Eval)
--   [Angelica's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Productoro-Eval)
--   [Motoki's Evaluation 1](https://github.com/ntrappe/cse112-s22-group2/wiki/Motoki's-Evaluation-1)
--   [Motoki's Evaluation 2](https://github.com/ntrappe/cse112-s22-group2/wiki/Motoki's-Evaluation-2)
--   [Maggie's evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Productoro-eval-maggie)
+- [CSE 110 Evaluation Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Project-Evaluation-Guide)
+- [Alejandro's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Tag.it-Eval)
+- [Nicole's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Exploding-Kitchen-Eval)
+- [Mingyu's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/birds-of-a-feather-cse-110-team-5-Eval)
+- [Angelica's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Productoro-Eval)
+- [Motoki's Evaluation 1](https://github.com/ntrappe/cse112-s22-group2/wiki/Motoki's-Evaluation-1)
+- [Motoki's Evaluation 2](https://github.com/ntrappe/cse112-s22-group2/wiki/Motoki's-Evaluation-2)
+- [Maggie's evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Productoro-eval-maggie)
+- [George's evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/meal_buddy-eval.md)
 
 ### Specs
 
--   TBD
+- TBD
 
 ### Guides
 
--   [Onboarding](https://github.com/ntrappe/cse112-s22-group2/wiki/Onboarding)
+- [Onboarding](https://github.com/ntrappe/cse112-s22-group2/wiki/Onboarding)
