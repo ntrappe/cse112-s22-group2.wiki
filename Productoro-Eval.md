@@ -48,9 +48,9 @@ If you would like to use a **video**:
 ## Tech Use - 10%
 > Which tools, languages, or technologies did they use? How many? How much effort would it take for you to feel comfortable using those tools or writing in those languages?
 
-` * Javascript, CSS, HTML - I have minimal experience in all three, however I have seen it in CSE 110 and also CSE 127 so I think I could try to manage, however there would definitely be a learning curve`  
-` * Babel-Jest and Cypress frameworks - no personal prior experience or knowledge`  
-` * EsLint and JSDoc for pipeline - slight exposure but would feel as if I would be starting from scratch to learn`  
+* Javascript, CSS, HTML - I have minimal experience in all three, however I have seen it in CSE 110 and also CSE 127 so I think I could try to manage, however there would definitely be a learning curve`  
+* Babel-Jest and Cypress frameworks - no personal prior experience or knowledge`  
+* EsLint and JSDoc for pipeline - slight exposure but would feel as if I would be starting from scratch to learn`  
 
 #### Score: 4/10
 
