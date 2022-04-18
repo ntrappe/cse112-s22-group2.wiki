@@ -3,7 +3,7 @@
 # Overview
 | Date       | Evaluator   | Github Project Link      |  Final Score | 
 | ---------- | ----------- | ------------------------ | ------------ | 
-| `mm-dd-yy` | `your name` | `https://github.com/...` | `/10`       |
+| `04-17-22` | `Riad Kassem Hammoud` | `https://github.com/cse110-sp21-group19/cse110-sp21-group19` | `/10`       |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
