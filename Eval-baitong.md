@@ -33,7 +33,7 @@ I really know poor about html and css, I'm not sure whether I can properly evalu
 ## User Experience - 20%
 > Is it clear how to interact with the app? Where there signals for what to do, what happened, if something went wrong, etc. Did it feel natural/intuitive/easy? Designers typically evaluate this with a study of [affordances, signifiers, feedback, etc.](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/docs/DesignSlidesCSE110.pdf)
 
-*The website is very clear and I can know how to use the app in the first time. And the detail function of the app is demonstrate in the info button on the up-right corner.
+*The website is very neat and I can know how to use the app in the first time. And the detail function of the app is demonstrate in the info button on the up-right corner.
 
 *But I think this timer will cause some confusion if you don't notice the info in the upper right corner.
 It will shows four squares, after user works for 25 minutes(default, can be customized) one square will turn green indicates that user complete one stage.
