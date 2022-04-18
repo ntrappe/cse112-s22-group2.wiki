@@ -3,7 +3,7 @@
 # Overview
 | Date     | Evaluator     | Github Project Link      |  Final Score | 
 | -------- | ------------- | ------------------------ | ------------ | 
-| 04-17-22 | Nicole Trappe | [Exploding Kitchen](https://github.com/cse110-fa21-group33/cse110-fa21-group33) | `/10` |
+| 04-17-22 | Nicole Trappe | [Exploding Kitchen](https://github.com/cse110-fa21-group33/cse110-fa21-group33) | `8.1/10` |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
