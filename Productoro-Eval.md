@@ -3,7 +3,7 @@
 # Overview
 | Date       | Evaluator   | Github Project Link      |  Final Score | 
 | ---------- | ----------- | ------------------------ | ------------ | 
-| `04-17-22` | `Angelica Consengco` |`https://github.com/nidhigiridhar/cse110-w21-group35` | `7.275/10`       |
+| `04-17-22` | `Angelica Consengco` |`https://github.com/nidhigiridhar/cse110-w21-group35` | `7.775/10`       |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
@@ -32,12 +32,12 @@ If you would like to use a **video**:
 ![example header](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/angelica/example-comment.png)  
 `- tests are not commented with description of test`  
 `- could use more inline comments in all files`  
-`- only a mention of documentation but could not find it, however src files are easily enough navigatable`
+`- helpful documentation!`
 `+ src files are organized in a meaningful, easy to understand hierarchy that can also be found on the homepage (see image below)`  
 ![file hierarchy](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/angelica/repo-org.png)  
 
 
-#### Score: 6/10
+#### Score: 8/10
 
 ## User Experience - 20%
 > Is it clear how to interact with the app? Where there signals for what to do, what happened, if something went wrong, etc. Did it feel natural/intuitive/easy? Designers typically evaluate this with a study of [affordances, signifiers, feedback, etc.](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/docs/DesignSlidesCSE110.pdf)
