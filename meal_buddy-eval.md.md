@@ -50,7 +50,7 @@ A vast majority of this project is very well organized in terms of readability
 > Is it clear how to interact with the app? Where there signals for what to do, what happened, if something went wrong, etc. Did it feel natural/intuitive/easy? Designers typically evaluate this with a study of [affordances, signifiers, feedback, etc.](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/docs/DesignSlidesCSE110.pdf)
 
 The site itself is very basic, or too basic if being honest.
-- The UI, even though is clean, but relatively plain
+- The UI, even though is clean, is relatively plain
 - Although there are CRUD features, that all it really has (for creating/deleting/editing the recipes)
 - One of the functionalities (meal planner) doesn't work (which is somewhat a big part of this website from the name of it)
 - Once again, can't use it unless you log-in, which is a bummer
@@ -67,6 +67,6 @@ If you have worked on a WebApp before, this project would be straight forward. I
 ## Motivation - 10%
 > How much do you want to work or do not want to work on this project?
 
-It has the basics of a decent website, but that's about it
+It has the basics of a decent website, but that's about it. We would have to add some extra features as well as fix up some UI design to make it look better.
 
 #### Score: 5/10
