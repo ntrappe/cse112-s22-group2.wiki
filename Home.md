@@ -19,8 +19,9 @@
 - [Angelica's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Productoro-Eval)
 - [Motoki's Evaluation 1](https://github.com/ntrappe/cse112-s22-group2/wiki/Motoki's-Evaluation-1)
 - [Motoki's Evaluation 2](https://github.com/ntrappe/cse112-s22-group2/wiki/Motoki's-Evaluation-2)
-- [Maggie's evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Productoro-eval-maggie)
-- [George's evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/meal_buddy-eval.md)
+- [Maggie's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Productoro-eval-maggie)
+- [George's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/meal_buddy-eval.md)
+- [Baitong's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Eval-baitong)
 
 ### Specs
 
