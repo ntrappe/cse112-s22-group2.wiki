@@ -42,6 +42,7 @@ It will shows four squares, after user works for 25 minutes(default, can be cust
 
 *The design of the whole app makes me feel very comfortable and the functionality is very obvious and pertinent.
 *But I think some interesting design should be added to encourage people to use it (If finished once, system give some interesting item that show they successfully use the Pomodoro Technique), otherwise people may give up because they are not that interested
+*weird output when using phone.
 
 #### Score: 8/10
 
