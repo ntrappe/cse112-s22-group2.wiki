@@ -32,6 +32,7 @@ If you would like to use a **video**:
 ![example header](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/angelica/example-comment.png)  
 `- tests are not commented with description of test`  
 `- could use more inline comments in all files`  
+`- only a mention of documentation but could not find it, however src files are easily enough navigatable`
 `+ src files are organized in a meaningful, easy to understand hierarchy that can also be found on the homepage (see image below)`  
 ![file hierarchy](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/angelica/repo-org.png)  
 
