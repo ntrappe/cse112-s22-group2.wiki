@@ -3,7 +3,7 @@
 # Overview
 | Date       | Evaluator   | Github Project Link                             |  Final Score | 
 | ---------- | ----------- | ------------------------                        | ------------ | 
-| `04-17-22` | `Baitong Hu`| `https://github.com/ntrappe/cse110-w21-group33` | `8.45/10`        |
+| `04-17-22` | `Baitong Hu`| `https://github.com/ntrappe/cse110-w21-group33` | `8.7/10`        |
 
 # Evaluation
 
