@@ -3,7 +3,7 @@
 # Overview
 | Date       | Evaluator   | Github Project Link      |  Final Score | 
 | ---------- | ----------- | ------------------------ | ------------ | 
-| `04-17-22` | `Angelica Consengco |`https://github.com/nidhigiridhar/cse110-w21-group35` | `/10`       |
+| `04-17-22` | `Angelica Consengco` |`https://github.com/nidhigiridhar/cse110-w21-group35` | `/10`       |
 
 # Evaluation
 Create a copy of this guide for yourself and add it to the Wiki.
@@ -28,9 +28,9 @@ If you would like to use a **video**:
 ## Readability - 25%
 > Is it easy to intuit what the code does? Are there comments, function headers, good variable names? Are the files very long? Does the file system follow some logical order? How easy is it to understand what each file does? How easy is it to understand what calls what, inputs or outputs, and the connections between files?
 
-`+ clear function/class headers in js files (see image below)`
-`![<image name>](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/<your-name>/<file name>)`
-`- tests are not commented with description of test`
+`+ clear function/class headers in js files (see image below)`  
+`![<example header>](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/<angelica>/<example-comment.png)`
+`- tests are not commented with description of test`  
 `- could use more inline comments in all files`
 `+ src files are organized in a meaningful, easy to understand hierarchy that can also be found on the homepage (see image below)`
 `![<image name>](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/<your-name>/<file name>)`
