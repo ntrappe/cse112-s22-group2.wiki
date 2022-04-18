@@ -4,7 +4,6 @@
 | Date       | Evaluator   | Github Project Link      |  Final Score | 
 | ---------- | ----------- | ------------------------ | ------------ | 
 | 04-16-22   |  Motoki Shintani | https://github.com/cse110-fa21-group33/cse110-fa21-group33 | 8.35 /10 |
-9 * 0.35 + 8 * 0.25 + 8 * 0.2 + 7 * 0.1 + 9 * 0.1
 
 # Evaluation
 
