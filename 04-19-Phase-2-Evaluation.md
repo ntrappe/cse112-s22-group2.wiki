@@ -1,9 +1,14 @@
 #### Team: Brute Force II | Group 2
 
 ### Overview
-| Date       | Time      | Type of Meeting          | Where   | Note Taker |
-| ---------- | --------- | ------------------------ | ------- | ---------- |
-| `mm-dd-yy` | `time`    | `e.g. planning, kickoff` | Zoom    | `name`     |
+| Date       | Time      | Type of Meeting | Where        | Note Taker |
+| ---------- | --------- | --------------- | ------------ | ---------- |
+| 04-19-22   | 6:20pm    | decision making | @112 lecture | `name`     |
+
+
+### Decisions
+- meeting notes should be titled `mm-dd-name-of-event`.
+- record what happened in the meeting, the major decisions, feedback, to-do items, etc.
 
 ### Previous Decisions
 #### Phase I
@@ -11,8 +16,6 @@
 | ------------------------------------------------------------------------------- | -------- |
 | [Exploding Kitchen](https://github.com/cse110-fa21-group33/cse110-fa21-group33) | George   |
 | [Eucalyptus](https://github.com/cse110-sp21-group19/cse110-sp21-group19)        | Angelica |
-
-
 
 #### Scores
 | Project                                                                                        | Score    | Evaluator(s)      |
@@ -30,11 +33,6 @@ projects were evaluated by multiple people and the projects that could not be
 tested were shown by the owner. For the projects with multiple evaluators, we averaged
 the scores to get the final, listed score.
 
-
-
-### Decisions
-- meeting notes should be titled `mm-dd-name-of-event`.
-- record what happened in the meeting, the major decisions, feedback, to-do items, etc.
 
 ### Attendance
 - [ ] Rudy Kassem
