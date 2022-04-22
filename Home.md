@@ -1,5 +1,8 @@
 ### Admin
 
+#### Architecture + Plans
+- [CI/CD RoadMap](https://github.com/ntrappe/cse112-s22-group2/wiki/CI-CD-RoadMap)
+
 #### The Team</summary>
 
 - [Team Page](https://github.com/ntrappe/cse112-s22-group2/wiki/Brute-Force-II---Team-Page)
