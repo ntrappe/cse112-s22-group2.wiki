@@ -1,7 +1,7 @@
 # CI/CD Roadmap
 
 ### Overview of the CI/CD Pipeline
-![Image of stages of CI/CD](/admin/media/images/CI-CD-Pipeline.png)
+![Image of stages of CI/CD](https://github.com/ntrappe/cse112-s22-group2/blob/main/admin/media/images/CI-CD-Pipeline.png)
 
 ## Linting
 The linter runs on a **push** to all branches except the docs branch and **PRs**.
