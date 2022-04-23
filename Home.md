@@ -13,6 +13,7 @@
 - [04-10-Kickoff](https://github.com/ntrappe/cse112-s22-group2/wiki/04-10-kickoff)
 - [04-15-Project-Eval-Part-I](https://github.com/ntrappe/cse112-s22-group2/wiki/04-15-Project-Eval-Part-I)
 - [04-19-Phase-2-Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/04-19-Phase-2-Evaluation)
+- [04-22-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/4-22-Weekly-Meeting)
 
 #### Prep
 
