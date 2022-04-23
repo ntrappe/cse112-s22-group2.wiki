@@ -9,7 +9,7 @@
 * Goal: Organizing workflow
 ### Decisions
 * Organizing repo:
-- Two teams: cleanup, CI/CD pipeline
+    - Two teams: cleanup, CI/CD pipeline
 - meeting notes should be titled `mm-dd-name-of-event`.
 - record what happened in the meeting, the major decisions, feedback, to-do items, etc.
 
