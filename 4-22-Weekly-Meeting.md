@@ -25,9 +25,9 @@
         - Nicole will be working with both teams
         - Slack channels have been created for both teams
 * To-do:
-- Make sure we agree on style guidelines and have feedback by **Sunday 8:00 am, 4/24**
-- Look through files and create a list of what needs attention/fixes by **Monday, 4/25**
-- Fill out whentomeet for your team by **midnight tonight**
+    - Make sure we agree on style guidelines and have feedback by **Sunday 8:00 am, 4/24**
+    - Look through files and create a list of what needs attention/fixes by **Monday, 4/25**
+    - Fill out whentomeet for your team by **midnight tonight**
 
 ### Attendance
 - [x] Rudy Kassem
