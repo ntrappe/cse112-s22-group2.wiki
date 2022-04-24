@@ -3,6 +3,7 @@
 #### Architecture + Plans
 - [CI/CD RoadMap](https://github.com/ntrappe/cse112-s22-group2/wiki/CI-CD-RoadMap)
 - [Old Testing Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Testing-Guide-(Example))
+- [Old CI/CD Workflow Ex](https://github.com/ntrappe/cse112-s22-group2/wiki/CI-CD-Workflow-Example)
 
 #### The Team</summary>
 
