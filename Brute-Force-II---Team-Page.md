@@ -12,6 +12,6 @@ _Your team page should have the name, the "theme" / "brand" of your team, any va
 - Needs to take breaks
 
 **Angelica Consengco** | [@jel](https://github.com/expjel)
-- Hi, I'm Angelica -- an almost-graduated Computer Engineering student! 
-- My values: patience, empathy, and having a good time. 
-- Current status: When I am not working, I'm watching the Sopranos. 
+- Hi, I'm Angelica — an almost-graduated Computer Engineering student! 
+- My values: patience, empathy, respect, and having a good time. 
+- Where I am right now: When I am not working, I'm watching the Sopranos. 
