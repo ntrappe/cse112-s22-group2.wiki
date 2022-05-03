@@ -11,7 +11,7 @@
 ### Decisions
 * CI/CD:
     - Some basic pipeline functionalities completed.
-        - Finished a set up for a basic linter for GitHub action. A liter for CSS, JS, and HTML
+        - Finished a set up for a basic linter for GitHub actions. A liter for CSS, JS, and HTML
         - Also finished JSDocs for GitHub actions.
 * Testing team:
     - Got Jest and Cypress tests to work
