@@ -22,6 +22,10 @@
 * More about the project itself:
     - Think more about our audience. So far we had (bold for what we are leaning to): **people who are stressed**, **high school students**, **people with short attention span**, people who are really forgetful, people that really enjoy aesthetics, possibly a group journal instead of a personal journal
     - With more specific audience, we might want to change the name of our website to something else
+    - Make sure the website is scalable with phones (which is possibly our primary device used with our audience)
+
+* Side stuff:
+    - Check if Cypress can possible do code coverage?
 
 
 ### Attendance
