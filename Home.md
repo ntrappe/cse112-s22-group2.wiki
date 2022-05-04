@@ -1,9 +1,7 @@
-### Admin
-
-#### The Team</summary>
+### The Team</summary>
 - [Team Page](https://github.com/ntrappe/cse112-s22-group2/wiki/Brute-Force-II---Team-Page)
 
-#### Architecture + Plans
+### Architecture + Plans
 - [CI/CD RoadMap](https://github.com/ntrappe/cse112-s22-group2/wiki/CI-CD-RoadMap)
 - [Old Testing Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Testing-Guide-(Example))
 - [Old CI/CD Workflow Ex](https://github.com/ntrappe/cse112-s22-group2/wiki/CI-CD-Workflow-Example)
@@ -12,7 +10,7 @@
 - [Style Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Style-Guide)
 - [Onboarding](https://github.com/ntrappe/cse112-s22-group2/wiki/Onboarding)
 
-#### Meetings
+### Meetings
 - [Sample Meeting Note](https://github.com/ntrappe/cse112-s22-group2/wiki/Meeting-Note-Guide)
 - [04-10-Kickoff](https://github.com/ntrappe/cse112-s22-group2/wiki/04-10-kickoff)
 - [04-15-Project-Eval-Part-I](https://github.com/ntrappe/cse112-s22-group2/wiki/04-15-Project-Eval-Part-I)
@@ -20,7 +18,7 @@
 - [04-22-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/4-22-Weekly-Meeting)
 - [04-29-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/4-29-Weekly-Meeting)
 
-#### Prep
+### Prep
 - [CSE 110 Evaluation Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Project-Evaluation-Guide)
 - [Alejandro's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Tag.it-Eval)
 - [Nicole's Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/Exploding-Kitchen-Eval)
