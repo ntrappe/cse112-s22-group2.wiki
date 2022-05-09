@@ -9,6 +9,7 @@
 ### Specs + Guides
 - [Style Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Style-Guide)
 - [Onboarding](https://github.com/ntrappe/cse112-s22-group2/wiki/Onboarding)
+- [The User](https://github.com/ntrappe/cse112-s22-group2/wiki/The-User)
 
 ### Meetings
 - [Sample Meeting Note](https://github.com/ntrappe/cse112-s22-group2/wiki/Meeting-Note-Guide)
