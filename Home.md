@@ -18,6 +18,7 @@
 - [04-19-Phase-2-Evaluation](https://github.com/ntrappe/cse112-s22-group2/wiki/04-19-Phase-2-Evaluation)
 - [04-22-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/4-22-Weekly-Meeting)
 - [04-29-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/4-29-Weekly-Meeting)
+- [05-06-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/5-6-Weekly-Meeting)
 
 ### Prep
 - [CSE 110 Evaluation Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Project-Evaluation-Guide)
