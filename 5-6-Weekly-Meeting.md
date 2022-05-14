@@ -20,17 +20,17 @@
          - Rudy: Not testing (110 back-end), Full-stack
          - Mingyu: Front-end (110 back-end)
          - Nicole: Design
-    - Decide main audience of our app
+    - Decide the main audience of our app
          - Mentally stressed high school student
     - Brainstorming the possible features/designs
          - Putting Emoji or checking mood when the user opens the app
          - Timestamp for each journal
-         - Create an option for setting up timer in the journal so that the journal will remind you at a specific time like a calender
+         - Create an option for setting up a timer in the journal so that the journal will remind you at a specific time like a calendar app.
          - Automatically create a new empty journal at a specific time (e.g., 9 pm) to remind users to write a journal
 
 * To-do:
     - Have a design session this weekend 
-    - After the session, we'll decide rolls
+    - After the session, we'll decide on rolls
 
 ### Attendance
 - [x] Rudy Kassem
