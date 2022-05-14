@@ -31,10 +31,10 @@
 
 ### MVP
 - CRUD: Create something, fetch it, change it, delete it. Default date, the ability to change dates 
-> - CRUD actions are most essential, don't necessarily care about how it looks at this stage
-> - Backend: Handle saving the HTML element
-> - Frontend: Create the UI. Adding error messages for user interactions
-> - Two HTML pages: One for choosing which log, one for the actual entry
+  - CRUD actions are most essential, don't necessarily care about how it looks at this stage
+  - Backend: Handle saving the HTML element
+  - Frontend: Create the UI. Adding error messages for user interactions
+  - Two HTML pages: One for choosing which log, one for the actual entry
 - Split the tasks into components that people can work on
 - We can avoid authentication and password protection, anything like that later as add-ons
 
