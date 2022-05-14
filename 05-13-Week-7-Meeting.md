@@ -30,21 +30,59 @@
 - Question: Daily log should be a priority, progress can wait
 
 ### MVP
-- CRUD: Create something, fetch it, change it, delete it. Default date, the ability to change dates 
-  - CRUD actions are most essential, don't necessarily care about how it looks at this stage
+- CRUD: Create something, fetch it, change it, delete it
+  - Default date, the ability to change dates 
+  - Functionalities are most essential, don't necessarily care about how it looks at this stage
   - Backend: Handle saving the HTML element
   - Frontend: Create the UI. Adding error messages for user interactions
-  - Two HTML pages: One for choosing which log, one for the actual entry
+    - Two HTML pages: One for choosing which log, one for the actual entry
 - Split the tasks into components that people can work on
 - We can avoid authentication and password protection, anything like that later as add-ons
 
 ### Assigning roles
-- 
+- Backend: Motoki, George, Mingyu(✨)
+- Frontend, edit team
+  - Deleting stuff
+  - Displaying the summaries of each daily log
+  - Members: Angelica, Maggie(👉👈), (Rudy), (Nicole)
+- Frontend, create team:
+  - Creating the UI that allows the user the edit a daily log, or create a new one
+  - Members: Alex(✨), Baitong, (Rudy), (Nicole)
+
+### Todo
+- Backend
+  - Given a custom component, see if you can change / delete it
+  - Create functions for e.g. Deleting all components
+  - Make sure you can id each component / log
+  - Need to return a success / error message
+- Frontend, logs
+  - Implement the different sections, getting them in place
+    - Semantic HTML, use `<section>` tags
+  - Journal: Should be the most straightforward part, default title
+  - Notes: Hitting enter should create a new line, default title
+  - Trackers: Make sure it's clickable
+  - Date: Use JS call to fetch current date
+  - Outputs: Changed at all? Saving?
+    - Making the save button grey out if nothing is changed
+  - Inputs: New or previous log
+  - Potentially: Create custom component that is a preview of the daily log
+- Frontend, inbox
+  - How to display each preview custom components
+  - How the edit button changes the toolbar display of the page
+  - Delete buttons: Make sure they are clickable
+  - Create button: Make sure it's clickable
+  - Error messages: Are you sure you want to do this? Wtf are you doing? 😳
+  - Inputs: Whether the logs are successfully fetched
+  - Outputs: What is to be deleted
+
+### Moving forward
+- Finish tasks (check in) by Sunday night, see what we can add and remove by then
 
 ### Misc
 - Nicole went through design
 - Midterms: Finish grading by Monday 8am
 
+Meeting adjourned <33
 
 ### Attendance
 - [x] Rudy Kassem
