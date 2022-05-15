@@ -11,6 +11,9 @@
 - [Onboarding](https://github.com/ntrappe/cse112-s22-group2/wiki/Onboarding)
 - [The User](https://github.com/ntrappe/cse112-s22-group2/wiki/The-User)
 
+### ADRs
+- [Template ADR](https://github.com/ntrappe/cse112-s22-group2/wiki/00-template)
+
 ### Meetings
 - [Sample Meeting Note](https://github.com/ntrappe/cse112-s22-group2/wiki/Meeting-Note-Guide)
 - [04-10-Kickoff](https://github.com/ntrappe/cse112-s22-group2/wiki/04-10-kickoff)
