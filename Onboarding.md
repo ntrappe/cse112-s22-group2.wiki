@@ -101,3 +101,42 @@ Check what branches you have:
       // example: git rebase -i HEAD~6
       // "pick" the top commit then "squash" the others
       git push --force-with-lease
+
+### Testing
+
+Tests should either be in `testing/jest/` or `testing/cypress/`. Unit tests are more likely to be in `jest/` while
+UI tests (especially if using ShadowDOM) should be in `cypress/`. Given tests in these folders:
+
+#### To run Jest tests:
+
+First install dependencies:
+
+`npm i`
+
+If this fails, run this instead:
+
+`npm i --force`
+
+Then run all the tests in `testing/jest/`:
+
+`npm run jest_test`
+
+#### To run Cypress tests:
+
+First install dependencies:
+
+`npm i`
+
+If this fails, run this instead:
+
+`npm i --force`
+
+If you would like to print out the results of all tests in `testing/cypress/` in the terminal:
+
+`npm run cypress_test`
+
+If you want to see the tests in action using the Cypress UI:
+
+Open `index.html` using `LiveServer`
+
+`npm run cypress_start`
