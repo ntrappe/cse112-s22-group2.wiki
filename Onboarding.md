@@ -1,6 +1,11 @@
 # Onboarding
 
-## Adding Code & Pull Requests
+## Table of Contents
+- [Developing Code](#developing-code)
+- [Setup](#setup)
+- [Testing](#testing)
+
+## Developing Code
 
 The `main` branch is configured to not allow direct modifications. When adding code, developers should create/use a **development branch** for their feature. This is to ensure that developers have the freedom to experiment with their code with no permanent repercussions to the `main` branch and so that the `main` branch remains functional at all times. Make sure that branches have informative names such as `dark-mode` rather than `dev2`. 
 
