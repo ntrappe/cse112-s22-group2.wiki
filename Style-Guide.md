@@ -1,6 +1,9 @@
 ## HTML Style Guide
 - Name HTML file based on the page name. All the HTML files must end with an extension of  '.html'
-- Keep styling out of .html files.
+- Use indentation correctly to align lines 
+- List attributes in order for each tag (type, id, class, name, value, etc)
+- Put descriptive ids for each tag unless you have a good reason to not include it
+- Keep styling out of .html files
   - use 4-space indentation
   - use double quotes instead of single quotes
   - you must satisfy all the rules below to pass the linter test.
