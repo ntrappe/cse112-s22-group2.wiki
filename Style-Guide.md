@@ -1,4 +1,30 @@
 ## HTML Style Guide
+- Name HTML file based on the page name. All the HTML files must end with an extension of  '.html'
+- Keep styling out of .html files.
+  - use 4-space indentation
+  - use double quotes instead of single quotes
+  - you must satisfy all the rules below to pass the linter test.
+    - should have <title> tag inside of \<head\> tag and give a title value inside.
+      > \<head\>\<title\>title name\</title\>\</head\>
+    - avoid using inline script
+      > \<img src="test.gif"\> // considered violation
+    - avoid using inline style
+      > \<div style="color:red"\>\</div\> // considered violation
+    - set lang attribute of \<html\> tag
+      > \<html lang="en"\>\</html\>
+    - tags must be paired
+      > \<ul\>\<li\>\</li\>\</ul\>
+    - Id and class value must use dash instead of using underline or hump
+      > \<div id="aaa-bbb"\> // valid \
+      > \<div id="aaa_bbb"\> // invalid \
+      > \<div id="aaaBbb"\> // invalid
+    - Id value should be unique
+      > \<div id="id1"\>\</div\>\<div id="id1"\>\</div\> // considered violation
+    - put DOCTYPE first before any line
+      > \<!DOCTYPE html\> \
+      > \<html\>\</html\>
+    - tag name and attribute name must be lowercase
+      > \<IMG SRC = "test.jpg"\>\</IMG\> // considered violation
 
 ## CSS Style Guide
 
