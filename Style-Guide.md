@@ -30,6 +30,12 @@
       > \<IMG SRC = "test.jpg"\>\</IMG\> // considered violation
 
 ## CSS Style Guide
+- Name CSS files with their corresponding components. They must end with an extension of '.css' or '.scss'.
+  - i.e. `daily-log.css`, `home-screen.css`
+- In order to pass the linter test, you must satisfy the rules above 
+  - there must always be a newline after the semicolon in declaration block.
+
+![css-style-guide-1](https://ibb.co/rtJB6Lv)
 
 ## JavaScript Style Guide
 
