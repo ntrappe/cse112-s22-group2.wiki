@@ -7,7 +7,7 @@
   - use 4-space indentation
   - use double quotes instead of single quotes
   - don't include whitespace around '=' sign
-  - you must satisfy all the rules below to pass the linter test.
+  - in order to pass the linter test, you must satisfy the rules below
     - should have <title> tag inside of \<head\> tag and give a title value inside.
       > \<head\>\<title\>title name\</title\>\</head\>
     - avoid using inline script
@@ -33,11 +33,11 @@
 ## CSS Style Guide
 - Name CSS files with their corresponding components. They must end with an extension of '.css' or '.scss'.
   - i.e. `daily-log.css`, `home-screen.css`
-- In order to pass the linter test, you must satisfy the rules above 
+- In order to pass the linter test, you must satisfy the rules below
   - use 4-space indentation
   - there must always be a newline after the semicolon in the declaration block
 <img src="https://i.ibb.co/9vjxTfG/Screenshot-258.png" alt="css-style-guide-1" style="height: 150px; width:150px;"/>
-
+  
   - there must always be an empty line before multi-line rules
 <img src="https://i.ibb.co/GsnjfLc/Screenshot-265.png" alt="css-style-guide-2" style="height: 150px; width:150px;"/>
 
@@ -51,6 +51,7 @@
 <img src="https://i.ibb.co/jfMLBDX/Screenshot-268.png" alt="css-style-guide-5" style="height: 150px; width:150px;"/>
 
 ## JavaScript Style Guide
+
 
 
 ### Notes
