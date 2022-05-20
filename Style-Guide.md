@@ -6,6 +6,7 @@
 - Keep styling out of .html files
   - use 4-space indentation
   - use double quotes instead of single quotes
+  - don't include whitespace around '=' sign
   - you must satisfy all the rules below to pass the linter test.
     - should have <title> tag inside of \<head\> tag and give a title value inside.
       > \<head\>\<title\>title name\</title\>\</head\>
@@ -33,11 +34,24 @@
 - Name CSS files with their corresponding components. They must end with an extension of '.css' or '.scss'.
   - i.e. `daily-log.css`, `home-screen.css`
 - In order to pass the linter test, you must satisfy the rules above 
-  - there must always be a newline after the semicolon in declaration block.
+  - use 4-space indentation
+  - there must always be a newline after the semicolon in the declaration block
+<img src="https://i.ibb.co/9vjxTfG/Screenshot-258.png" alt="css-style-guide-1" style="height: 150px; width:150px;"/>
 
-![css-style-guide-1](https://ibb.co/rtJB6Lv)
+  - there must always be an empty line before multi-line rules
+<img src="https://i.ibb.co/GsnjfLc/Screenshot-265.png" alt="css-style-guide-2" style="height: 150px; width:150px;"/>
+
+  - there must always be a single space after the colon
+<img src="https://i.ibb.co/9gkzB8G/Screenshot-262.png" alt="css-style-guide-3" style="height: 150px; width:150px;"/>
+
+  - properties must be lowercase
+<img src="https://i.ibb.co/PcXKhYB/Screenshot-264.png" alt="css-style-guide-4" style="height: 150px; width:150px;"/>
+
+  - hexadecimal values for colors must be lowercase
+<img src="https://i.ibb.co/jfMLBDX/Screenshot-268.png" alt="css-style-guide-5" style="height: 150px; width:150px;"/>
 
 ## JavaScript Style Guide
+
 
 ### Notes
 Check out the official workflow guidelines to understand how we're enforcing these styles.
