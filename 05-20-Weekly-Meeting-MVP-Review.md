@@ -59,6 +59,8 @@ What each person worked on in the last week:
 - meet Sunday night to go over work
 - people will stay on current team + finish work
 - Maggie/Alejandro finished/almost done with work so can help with control
+- start working on documentation
+- testing required as part of PR
 
 ### Attendance
 - [x] Rudy Kassem
