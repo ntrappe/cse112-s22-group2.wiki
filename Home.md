@@ -12,7 +12,7 @@
 - [The User](https://github.com/ntrappe/cse112-s22-group2/wiki/The-User)
 
 ### ADRs
-- [Template ADR](https://github.com/ntrappe/cse112-s22-group2/wiki/00-template)
+- [00 Template ADR](https://github.com/ntrappe/cse112-s22-group2/wiki/00-template)
 
 ### Meetings
 - [Sample Meeting Note](https://github.com/ntrappe/cse112-s22-group2/wiki/Meeting-Note-Guide)
