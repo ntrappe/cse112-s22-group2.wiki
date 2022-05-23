@@ -13,6 +13,8 @@
 
 ### ADRs
 - [00 Template ADR](https://github.com/ntrappe/cse112-s22-group2/wiki/00-template)
+- [01 Date-As-Key](https://github.com/ntrappe/cse112-s22-group2/wiki/01-date_as_key)
+
 
 ### Meetings
 - [Sample Meeting Note](https://github.com/ntrappe/cse112-s22-group2/wiki/Meeting-Note-Guide)
