@@ -19,17 +19,15 @@ George and Motoki
 - Angelica: Design color note component. 
 Fix inbox html. 
 Improve code of inbox note part. 
-
 - Maggie: Daily log preview PR.
 Daily log component test.
-Dode integrate.
-
+Code integrate.
 ### Discuss
 **Customize vs Preset**
 - Color schemes add basic first then add more fancy theme
 
 ### Task assign:
-Backend Team: Tracker.
+- Backend Team: Tracker.
 
 ### Attendance
 - [x] Rudy Kassem
