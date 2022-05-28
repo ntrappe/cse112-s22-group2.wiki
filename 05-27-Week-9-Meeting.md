@@ -29,6 +29,7 @@ Code integrate.
 - No option to change the font.
 
 ### Task assign:
+- Frontend Team: Get involved in the tasks they want to participate in.
 - Backend Team: Tracker.
 
 ### Attendance
