@@ -23,8 +23,10 @@ Improve code of inbox note part.
 Daily log component test.
 Code integrate.
 ### Discuss
-**Customize vs Preset**
-- Color schemes add basic first then add more fancy theme
+**Color Customize vs Preset**
+- Professor mentioned about customize color scheme and font.
+- Color schemes add basic first then add more fancy theme.
+- No option to change the font.
 
 ### Task assign:
 - Backend Team: Tracker.
