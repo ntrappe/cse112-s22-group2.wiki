@@ -25,7 +25,7 @@ Daily log component test.
 Dode integrate.
 
 ### Discuss
-** Customize vs Preset
+** Customize vs Preset **
 - Color schemes add basic first then add more fancy theme
 
 ### Task assign:
