@@ -10,16 +10,16 @@ George and Motoki
 
 ### What we have done 
 
-**Back-end Team** 
-Mostly issue #15.
+**Back-end Team**
+-Mostly issue #15.
 **Front-end Team**
-Baitong: Before last week Daily Inbox and begin testing, this week continue testing
-Alejandro: Write more tests for Daily Inbox.
-Angelica: Design color note component 
+- Baitong: Before last week Daily Inbox and begin testing, this week continue testing
+- Alejandro: Write more tests for Daily Inbox.
+- Angelica: Design color note component 
 Fix inbox html
 Improve inbox note part
 
-Maggie:daily log preview pr
+- Maggie: daily log preview pr
 daily log component test
 code integrete
 
