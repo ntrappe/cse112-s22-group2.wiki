@@ -27,6 +27,7 @@
 - [05-06-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/5-6-Weekly-Meeting)
 - [05-13-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/05-13-Week-7-Meeting)
 - [05-20-Weekly-Meeting-MVP-Review](https://github.com/ntrappe/cse112-s22-group2/wiki/05-20-Weekly-Meeting-MVP-Review)
+- [05-27-Weekly-Meeting](https://github.com/ntrappe/cse112-s22-group2/wiki/05-27-Week-9-Meeting)
 
 ### Prep
 - [CSE 110 Evaluation Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Project-Evaluation-Guide)
