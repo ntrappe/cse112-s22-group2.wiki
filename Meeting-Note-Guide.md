@@ -13,12 +13,12 @@
 - record what happened in the meeting, the major decisions, feedback, to-do items, etc.
 
 ### Attendance
-- [x] Rudy Kassem
-- [x] Alejandro Marquez 
-- [x] Angelica Consengco
-- [x] Baitong Hu
-- [x] George Gavrilov
-- [x] Mingyu Li
-- [x] Motoki Shintani
-- [x] Maggie Mao
+- [ ] Rudy Kassem
+- [ ] Alejandro Marquez 
+- [ ] Angelica Consengco
+- [ ] Baitong Hu
+- [ ] George Gavrilov
+- [ ] Mingyu Li
+- [ ] Motoki Shintani
+- [ ] Maggie Mao
 - [ ] Nicole Trappe
