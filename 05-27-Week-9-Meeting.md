@@ -10,8 +10,9 @@ George and Motoki
 
 ### What we have done 
 
-Back-end Team: Mostly issue #15.
-Front-end Team:
+**Back-end Team** 
+Mostly issue #15.
+**Front-end Team**
 Baitong: Before last week Daily Inbox and begin testing, this week continue testing
 Alejandro: Write more tests for Daily Inbox.
 Angelica: Design color note component 
