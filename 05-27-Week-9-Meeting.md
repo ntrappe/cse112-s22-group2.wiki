@@ -3,7 +3,7 @@
 ### Overview
 | Date       | Time      | Type of Meeting          | Where   | Note Taker |
 | ---------- | --------- | ------------------------ | ------- | ---------- |
-| `05-27-22` | `Friday`    | `e.g. planning, kickoff` | Zoom    | `name`     |
+| `05-27-22` | `Friday`    | `Review Discuss and Planning` | Zoom    | `Baitong`     |
 
 ### Review other team
 George and Motoki
