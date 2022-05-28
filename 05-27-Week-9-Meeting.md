@@ -16,13 +16,13 @@ George and Motoki
 **Front-end Team**
 - Baitong: Before last week Daily Inbox and begin testing, this week continue testing
 - Alejandro: Write more tests for Daily Inbox.
-- Angelica: Design color note component 
-Fix inbox html
-Improve inbox note part
+- Angelica: Design color note component. 
+Fix inbox html. 
+Improve code of inbox note part. 
 
-- Maggie: daily log preview pr
-daily log component test
-code integrete
+- Maggie: Daily log preview PR.
+Daily log component test.
+Dode integrate.
 
 ### Discuss
 - Customize vs Preset
