@@ -10,6 +10,7 @@
 - [Style Guide](https://github.com/ntrappe/cse112-s22-group2/wiki/Style-Guide)
 - [Onboarding](https://github.com/ntrappe/cse112-s22-group2/wiki/Onboarding)
 - [The User](https://github.com/ntrappe/cse112-s22-group2/wiki/The-User)
+- [Frenemies Interaction](https://github.com/ntrappe/cse112-s22-group2/wiki/Frenemies-Interaction)
 
 ### ADRs
 - [00 Template ADR](https://github.com/ntrappe/cse112-s22-group2/wiki/00-template)
