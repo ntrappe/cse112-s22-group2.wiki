@@ -4,6 +4,8 @@
 - test what previews look like with removing incomplete sections instead of greying them out
   - for example: if a user did not do **notes** then we would only include **trackers** and **journal** as icons on the preview 
   - currently: if a user did not do **notes** then **trackers** and **journal** were highlighted in green and **notes** in grey
+- said that **`Edit`** button intuitive: knows it deletes/modifies the previews
+- said that new log icon was intuitive: knew it would create a new long
 
 ## Peer Developer Feedback
 - let users create a log for any date
