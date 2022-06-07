@@ -11,20 +11,12 @@ How to set up the main page so navigating is pretty easy and intuitive
 
 * Hamburger button that shows all of the possible navigation tabs
 * Have a general menu for logs and separate menu for progress
+* Have separate tabs for each feature (Daily logs, Monthly logs, Progress)
 
 ## Decision Outcome
 
 Chosen option: "[option 1]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
 
-### Positive Consequences <!-- optional -->
-
-* [e.g., improvement of quality attribute satisfaction, follow-up decisions required, …]
-* …
-
-### Negative Consequences <!-- optional -->
-
-* [e.g., compromising quality attribute, follow-up decisions required, …]
-* …
 
 ## Pros and Cons of the Options <!-- optional -->
 
