@@ -15,7 +15,7 @@
 ### ADRs
 - [00 Template ADR](https://github.com/ntrappe/cse112-s22-group2/wiki/00-template)
 - [01 Date-As-Key](https://github.com/ntrappe/cse112-s22-group2/wiki/01-date_as_key)
-- [02-navigation-of-homescreen](https://github.com/ntrappe/cse112-s22-group2/wiki/02-navigation-of-homescreen-on-main-screen)
+- [02 Navigation-of-homescreen](https://github.com/ntrappe/cse112-s22-group2/wiki/02-navigation-of-homescreen-on-main-screen)
 
 ### Manual Testing
 - [Notes and Journal](https://github.com/ntrappe/cse112-s22-group2/wiki/Manual-Testing-for-Notes-and-Journal)
