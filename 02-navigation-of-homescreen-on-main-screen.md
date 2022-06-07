@@ -1,4 +1,4 @@
-# [short title of solved problem and solution]
+# Home screen with 3 main redirects to Daily logs, Monthly Logs, and Progress
 
 * Status: Accepted <!-- optional -->
 * Deciders: Entire team <!-- optional -->
