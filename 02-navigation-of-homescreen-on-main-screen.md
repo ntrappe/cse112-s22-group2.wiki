@@ -9,13 +9,13 @@ How to set up the main page so navigating is pretty easy and intuitive
 
 ## Considered Options
 
-* Hamburger button that shows all of the possible navigation tabs
-* Have a general menu for logs and separate menu for progress
-* Have separate tabs for each feature (Daily logs, Monthly logs, Progress)
+* **Option 1**: Hamburger button that shows all of the possible navigation tabs
+* **Option 2**: Have a general menu for logs and separate menu for progress
+* **Option 3**: Have separate tabs for each feature (Daily logs, Monthly logs, Progress)
 
 ## Decision Outcome
 
-Chosen option: "[option 1]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
+Chosen option: **Option 3**:
 
 
 ## Pros and Cons of the Options <!-- optional -->
