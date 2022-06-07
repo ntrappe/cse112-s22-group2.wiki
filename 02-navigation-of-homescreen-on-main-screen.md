@@ -7,18 +7,10 @@
 
 How to set up the main page so navigating is pretty easy and intuitive
 
-## Decision Drivers <!-- optional -->
-
-* [driver 1, e.g., a force, facing concern, …]
-* [driver 2, e.g., a force, facing concern, …]
-* … <!-- numbers of drivers can vary -->
-
 ## Considered Options
 
-* [option 1]
-* [option 2]
-* [option 3]
-* … <!-- numbers of options can vary -->
+* Hamburger button that shows all of the possible navigation tabs
+* Have a general menu for logs and separate menu for progress
 
 ## Decision Outcome
 
