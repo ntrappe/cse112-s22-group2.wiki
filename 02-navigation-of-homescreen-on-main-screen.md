@@ -1,7 +1,7 @@
 # Home screen with 3 main redirects to Daily logs, Monthly Logs, and Progress
 
 * Status: Accepted <!-- optional -->
-* Deciders: Entire team <!-- optional -->
+* Deciders: Entire team (proposed by Nicole) <!-- optional -->
 
 ## Context and Problem Statement
 
@@ -15,7 +15,7 @@ How to set up the main page so navigating is pretty easy and intuitive
 
 ## Decision Outcome
 
-Chosen option: **Option 3**:
+Chosen option: **Option 3**. Just have 3 main redirection tabs on the main page so users can easily pick which kind of task they want to work on or check.
 
 
 ## Pros and Cons of the Options <!-- optional -->
