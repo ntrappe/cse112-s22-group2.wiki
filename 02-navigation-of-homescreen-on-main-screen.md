@@ -20,14 +20,14 @@ Chosen option: **Option 3**. Just have 3 main redirection tabs on the main page 
 
 ## Pros and Cons of the Options <!-- optional -->
 
-### * Option 1:
+- ### Option 1:
 
-### * Option 2:
+- ### Option 2:
 
 
-### **Option 3:***
-*Pros:
-*Cons:
+### **Option 3:**
+* Pros:
+* Cons:
 
 Yes
 
