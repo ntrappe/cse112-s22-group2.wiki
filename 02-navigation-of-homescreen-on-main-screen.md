@@ -3,11 +3,9 @@
 * Status: Accepted <!-- optional -->
 * Deciders: Entire team <!-- optional -->
 
-Technical Story: [description | ticket/issue URL] <!-- optional -->
-
 ## Context and Problem Statement
 
-[Describe the context and problem statement, e.g., in free form using two to three sentences. You may want to articulate the problem in form of a question.]
+How to set up the main page so navigating is pretty easy and intuitive
 
 ## Decision Drivers <!-- optional -->
 
