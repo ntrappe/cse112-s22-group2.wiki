@@ -20,36 +20,16 @@ Chosen option: **Option 3**. Just have 3 main redirection tabs on the main page 
 
 ## Pros and Cons of the Options <!-- optional -->
 
-### [option 1]
+### * Option 1:
 
-[example | description | pointer to more information | …] <!-- optional -->
+### * Option 2:
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
 
-### [option 2]
+### **Option 3:***
+*Pros:
+*Cons:
 
-[example | description | pointer to more information | …] <!-- optional -->
+Yes
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
-
-### [option 3]
-
-[example | description | pointer to more information | …] <!-- optional -->
-
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
-
-## Links <!-- optional -->
-
-* [Link type] [Link to ADR] <!-- example: Refined by [ADR-0005](0005-example.md) -->
-* … <!-- numbers of links can vary -->
 
 <!-- markdownlint-disable-file MD013 -->
