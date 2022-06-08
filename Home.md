@@ -17,6 +17,7 @@
 - [01 Date-As-Key](https://github.com/ntrappe/cse112-s22-group2/wiki/01-date_as_key)
 - [02 Navigation-of-homescreen](https://github.com/ntrappe/cse112-s22-group2/wiki/02-navigation-of-homescreen-on-main-screen)
 - [03 Organizing-Daily-Log](https://github.com/ntrappe/cse112-s22-group2/wiki/03-Organizing-daily-log)
+- [06 Date-Button]( https://github.com/ntrappe/cse112-s22-group2/wiki/06-Date-button)
 
 
 ### Manual Testing
